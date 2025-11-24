@@ -1,0 +1,100 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Atisha Baranwal - Resume</title>
+  <style>
+    /* Basic reset */
+    *{box-sizing:border-box;margin:0;padding:0}
+    body{font-family: Georgia, 'Times New Roman', serif; background:#fff;color:#111}
+
+    /* Layout: a narrow left column and wide right white space (like the photo) */
+    .container{max-width:1100px;margin:28px auto;display:flex;gap:30px;padding:10px}
+    .left{width:320px}
+    .right{flex:1}
+
+    /* Header / name */
+    .name{font-size:22px;font-weight:700;margin-bottom:12px}
+
+    /* Avatar */
+    .avatar{width:60px;height:80px;object-fit:cover;border-radius:6px;border:1px solid #222;margin-bottom:10px}
+
+    /* About */
+    .about{font-size:13px;color:#222;margin-bottom:16px}
+
+    /* Blue divider bars seen in the photo */
+    .divider{height:12px;background:linear-gradient(90deg,#1f4db3,#2b5fe0);margin:14px 0;border-radius:2px}
+
+    /* Lists and skills */
+    ul{margin-left:18px;margin-bottom:12px}
+    li{font-size:13px;line-height:1.6;color:#222}
+
+    /* Section headings appear small and subtle in image */
+    .section-title{font-size:13px;font-weight:600;margin:8px 0}
+
+    /* Education block text styling */
+    .education p{font-size:13px;line-height:1.4;margin-bottom:8px}
+
+    /* Footer small notes */
+    .tiny{font-size:12px;color:#444;margin-top:10px}
+
+    /* Make page look like simple print resume */
+    @media (max-width:700px){.container{flex-direction:column}.left{width:100%}}
+  </style>
+</head>
+<body>
+  <div class="container">
+    <div class="left">
+      <!-- Use the uploaded image file path as the avatar. If you move the file, update the src path. -->
+      <img class="avatar" src="photo.jpeg" alt="Profile"/>
+      <div class="name">Sanghmitra Shakya</div>
+
+      <div class="about">
+        CSE Under-Graduate at ABES Engineering College Ghaziabad <br>
+        A Resident of Buxar, Bihar
+      </div>
+
+      <div class="divider" aria-hidden="true"></div>
+
+      <div class="section">
+        <div class="section-title">1. Programming Languages</div>
+        <ul>
+          <li>Python, C++</li>
+        </ul>
+
+        <div class="section-title">2. Web Technologies</div>
+        <ul>
+          <li>HTML</li>
+          <li>CSS</li>
+          <li>Javascript</li>
+        </ul>
+      </div>
+
+      <div class="divider" aria-hidden="true"></div>
+
+      <div class="section education">
+        <div class="section-title">Education</div>
+        <p>1. Btech in Computer Science and Engineering(Data Science) from ABES Engineering College</p>
+        <p>2.+2 H/S KATHARAI BUXAR <br>Percentage-81%</p>
+        <p>3. MOTHER TERESA PUB SCHL DULARPUR ARA BHOJPUR BR <br>Percentage-90%</p>
+      </div>
+
+      <div class="divider" aria-hidden="true"></div>
+
+      <div class="section">
+        <div class="section-title">Experience</div>
+        <ul>
+          <li>Worked in tech Mahindra as an Intern for 6 months.</li>
+        </ul>
+      </div>
+
+      <div class="tiny">Last updated: 2025</div>
+    </div>
+
+    <div class="right">
+      <!-- The right column is intentionally left mostly empty to mimic the photographed layout -->
+    </div>
+  </div>
+</body>
+</html>
